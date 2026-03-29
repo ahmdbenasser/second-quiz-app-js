@@ -1,0 +1,74 @@
+[
+  {
+    "title": "What does CSS stand for?",
+    "answer_1": "Creative Style Sheets",
+    "answer_2": "Cascading Style Sheets",
+    "answer_3": "Colorful Style Sheets",
+    "answer_4": "Computer Style Sheets",
+    "right_answer": "Cascading Style Sheets"
+  },
+  {
+    "title": "Which HTML tag is used to create a hyperlink?",
+    "answer_1": "<link>",
+    "answer_2": "<a>",
+    "answer_3": "<href>",
+    "answer_4": "<hyperlink>",
+    "right_answer": "<a>"
+  },
+  {
+    "title": "Which method is used to select elements in JavaScript?",
+    "answer_1": "getElementById()",
+    "answer_2": "querySelector()",
+    "answer_3": "Both A and B",
+    "answer_4": "None",
+    "right_answer": "Both A and B"
+  },
+  {
+    "title": "What does DOM stand for?",
+    "answer_1": "Document Object Model",
+    "answer_2": "Data Object Model",
+    "answer_3": "Document Oriented Model",
+    "answer_4": "Display Object Model",
+    "right_answer": "Document Object Model"
+  },
+  {
+    "title": "Which of the following is a JavaScript data type?",
+    "answer_1": "String",
+    "answer_2": "Number",
+    "answer_3": "Boolean",
+    "answer_4": "All of the above",
+    "right_answer": "All of the above"
+  },
+  {
+    "title": "Which HTML element is used to define the largest heading?",
+    "answer_1": "<h6>",
+    "answer_2": "<heading>",
+    "answer_3": "<h1>",
+    "answer_4": "<head>",
+    "right_answer": "<h1>"
+  },
+  {
+    "title": "Which CSS property is used to change text color?",
+    "answer_1": "text-color",
+    "answer_2": "color",
+    "answer_3": "font-color",
+    "answer_4": "text-style",
+    "right_answer": "color"
+  },
+  {
+    "title": "What does JS stand for?",
+    "answer_1": "Java Source",
+    "answer_2": "JavaScript",
+    "answer_3": "Just Script",
+    "answer_4": "JSON Script",
+    "right_answer": "JavaScript"
+  },
+  {
+    "title": "Which loop is used in JavaScript?",
+    "answer_1": "for",
+    "answer_2": "while",
+    "answer_3": "do...while",
+    "answer_4": "All of the above",
+    "right_answer": "All of the above"
+  }
+]
